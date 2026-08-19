@@ -1,9 +1,7 @@
 const { test, expect } = require('@playwright/test');
 test.setTimeout(90000);
 
-// ============================================================
 // APPLICATION CONFIGURATION
-// ============================================================
 
 const BASE_URL = 'https://stage.julianpie.com';
 
@@ -12,10 +10,7 @@ const LOGIN_URL = `${BASE_URL}/login`;
 const COUNTER_NOTES_URL =
     `${BASE_URL}/counter-notes`;
 
-
-// ============================================================
 // HARDCODED LOGIN CREDENTIALS
-// ============================================================
 
 const VALID_EMAIL =
     'vaibhavshinde+a1@bitcot.com';
@@ -23,10 +18,7 @@ const VALID_EMAIL =
 const VALID_PASSWORD =
     'Bitcot@123';
 
-
-// ============================================================
 // LOGIN FUNCTION
-// ============================================================
 
 async function loginToApplication(page) {
 
@@ -94,9 +86,7 @@ async function loginToApplication(page) {
 }
 
 
-// ============================================================
 // OPEN COUNTER NOTES
-// ============================================================
 
 async function openCounterNotes(page) {
 
@@ -144,9 +134,7 @@ async function openCounterNotes(page) {
 }
 
 
-// ============================================================
 // OPEN ADD NOTE MODAL
-// ============================================================
 
 async function openAddNoteModal(page) {
 
@@ -180,18 +168,15 @@ async function openAddNoteModal(page) {
 }
 
 
-// ============================================================
 // COUNTER NOTES REGRESSION SUITE
-// ============================================================
 
 test.describe(
     'Julian Pie - Counter Notes Regression Testing',
     () => {
 
 
-        // ====================================================
+      
         // LOGIN BEFORE EACH TEST
-        // ====================================================
 
         test.beforeEach(
             async ({ page }) => {
@@ -208,10 +193,8 @@ test.describe(
         );
 
 
-        // ====================================================
         // TC_CN_001
         // Verify Counter Notes Page
-        // ====================================================
 
         test(
             'TC_CN_001 - Verify Counter Notes page loads',
@@ -247,10 +230,8 @@ test.describe(
         );
 
 
-        // ====================================================
         // TC_CN_002
         // Verify Search Field
-        // ====================================================
 
         test(
             'TC_CN_002 - Verify Search field',
@@ -287,10 +268,8 @@ test.describe(
         );
 
 
-        // ====================================================
         // TC_CN_003
         // Search Negative
-        // ====================================================
 
         test(
             'TC_CN_003 - Verify invalid Search does not break page',
@@ -322,10 +301,8 @@ test.describe(
         );
 
 
-        // ====================================================
         // TC_CN_004
         // Verify Recipient Filter
-        // ====================================================
 
         test(
             'TC_CN_004 - Verify Recipients filter',
@@ -356,10 +333,10 @@ test.describe(
         );
 
 
-        // ====================================================
+       
         // TC_CN_005
         // Verify Recipient List
-        // ====================================================
+        
 
         test(
             'TC_CN_005 - Verify recipient options are displayed',
@@ -393,10 +370,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_006
         // Verify Recipient Selection
-        // ====================================================
+        
 
         test(
             'TC_CN_006 - Verify recipient can be selected',
@@ -435,10 +412,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_007
         // Verify Date Selector
-        // ====================================================
+        
 
         test(
             'TC_CN_007 - Verify Date selector',
@@ -463,10 +440,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_008
         // Verify Date Picker Opens
-        // ====================================================
+        
 
         test(
             'TC_CN_008 - Verify Date picker opens',
@@ -491,10 +468,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_009
         // Verify All Notes
-        // ====================================================
+        
 
         test(
             'TC_CN_009 - Verify All Notes tab',
@@ -524,10 +501,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_010
         // Verify All Alerts
-        // ====================================================
+        
 
         test(
             'TC_CN_010 - Verify All Alerts navigation',
@@ -557,10 +534,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_011
         // Verify Table Header
-        // ====================================================
+        
 
         test(
             'TC_CN_011 - Verify Counter Notes table headers',
@@ -610,10 +587,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_012
         // Add Note Modal
-        // ====================================================
+        
 
         test(
             'TC_CN_012 - Verify Add New Note modal opens',
@@ -656,10 +633,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_013
         // Negative - Blank Add Note
-        // ====================================================
+        
 
         test(
             'TC_CN_013 - Verify validation for blank Add Note',
@@ -704,10 +681,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_014
         // Verify Recipient Dropdown in Add Note
-        // ====================================================
+        
 
         test(
             'TC_CN_014 - Verify Add Note recipient dropdown',
@@ -750,10 +727,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_015
         // Cancel Add Note
-        // ====================================================
+        
 
         test(
             'TC_CN_015 - Verify Cancel closes Add Note modal',
@@ -791,10 +768,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_016
         // Close Add Note
-        // ====================================================
+        
 
         test(
             'TC_CN_016 - Verify Close icon closes Add Note modal',
@@ -828,10 +805,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_017
         // Open Existing Note
-        // ====================================================
+        
 
         test(
             'TC_CN_017 - Verify existing Note popup',
@@ -894,10 +871,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_018
         // Reply
-        // ====================================================
+        
 
         test(
             'TC_CN_018 - Verify Reply Note functionality',
@@ -966,10 +943,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_019
         // Forward
-        // ====================================================
+        
 
         test(
             'TC_CN_019 - Verify Forward Note functionality',
@@ -1030,10 +1007,10 @@ test.describe(
         );
 
 
-        // ====================================================
+        
         // TC_CN_020
         // Verify Footer
-        // ====================================================
+        
 
         test(
             'TC_CN_020 - Verify Footer',
@@ -1059,10 +1036,10 @@ test.describe(
             }
 
             
-        );// ====================================================
+        );
 // TC_CN_021
 // Verify Search Clear
-// ====================================================
+
 
 test(
     'TC_CN_021 - Verify Search field can be cleared',
@@ -1096,11 +1073,11 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_022
 // Search using Special Characters
 // NEGATIVE
-// ====================================================
+
 
 test(
     'TC_CN_022 - Verify special characters in Search',
@@ -1141,11 +1118,11 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_023
 // Search with Long Text
 // NEGATIVE
-// ====================================================
+
 
 test(
     'TC_CN_023 - Verify long Search input does not break page',
@@ -1186,19 +1163,19 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_024
 // Verify Recipient Filter Contains Expected Recipients
 // STABLE VERSION FOR FULL REGRESSION RUN
-// ====================================================
+
 
 test(
     'TC_CN_024 - Verify recipient filter contains expected recipients',
     async ({ page }) => {
 
-        // ====================================================
+        
         // STEP 1: Locate Recipients combobox directly
-        // ====================================================
+        
 
         const recipientCombobox = page.locator(
             '.filter-wrapper .multiselect-wrapper[aria-placeholder="Recipients"]'
@@ -1211,9 +1188,9 @@ test(
         });
 
 
-        // ====================================================
+        
         // STEP 2: Wait until recipient data is available
-        // ====================================================
+        
 
         const recipientContainer = recipientCombobox.locator(
             '..'
@@ -1239,16 +1216,16 @@ test(
             .toBeGreaterThan(0);
 
 
-        // ====================================================
+        
         // STEP 3: Open Recipient dropdown
-        // ====================================================
+        
 
         await recipientCombobox.click();
 
 
-        // ====================================================
+        
         // STEP 4: Verify combobox is expanded
-        // ====================================================
+        
 
         await expect(
             recipientCombobox
@@ -1261,9 +1238,9 @@ test(
         );
 
 
-        // ====================================================
+        
         // STEP 5: Locate only this dropdown
-        // ====================================================
+        
 
         const recipientDropdown =
             recipientContainer.locator(
@@ -1278,9 +1255,9 @@ test(
         });
 
 
-        // ====================================================
+        
         // STEP 6: Wait again for visible recipient options
-        // ====================================================
+        
 
         await expect
             .poll(
@@ -1302,9 +1279,9 @@ test(
             .toBeGreaterThan(0);
 
 
-        // ====================================================
+        
         // STEP 7: Verify Julian
-        // ====================================================
+        
 
         const julianOption =
             recipientDropdown.locator(
@@ -1319,9 +1296,9 @@ test(
         });
 
 
-        // ====================================================
+        
         // STEP 8: Verify Santa Ysabel
-        // ====================================================
+        
 
         const santaOption =
             recipientDropdown.locator(
@@ -1336,9 +1313,9 @@ test(
         });
 
 
-        // ====================================================
+        
         // STEP 9: Verify Rosie's
-        // ====================================================
+        
 
         const rosieOption =
             recipientDropdown.locator(
@@ -1353,9 +1330,9 @@ test(
         });
 
 
-        // ====================================================
+        
         // STEP 10: Verify minimum recipient count
-        // ====================================================
+        
 
         const totalRecipients =
             await recipientDropdown
@@ -1378,10 +1355,10 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_025
 // Verify Date Range Value
-// ====================================================
+
 
 test(
     'TC_CN_025 - Verify date picker displays date range',
@@ -1411,10 +1388,10 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_026
 // Verify Record Not Found or Note Data
-// ====================================================
+
 
 test(
     'TC_CN_026 - Verify notes list handles data and empty state',
@@ -1464,10 +1441,10 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_027
 // Verify Note Row Structure
-// ====================================================
+
 
 test(
     'TC_CN_027 - Verify existing note row displays sender note and time',
@@ -1519,10 +1496,10 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_028
 // Cancel Existing Note Popup
-// ====================================================
+
 
 test(
     'TC_CN_028 - Verify Cancel closes existing Note popup',
@@ -1575,10 +1552,10 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_029
 // Close Existing Note using X
-// ====================================================
+
 
 test(
     'TC_CN_029 - Verify Close icon closes Note popup',
@@ -1633,10 +1610,10 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_030
 // Reply - Character Limit
-// ====================================================
+
 
 test(
     'TC_CN_030 - Verify Reply message has 255 character limit',
@@ -1689,10 +1666,10 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_031
 // Reply - 255 Character Warning
-// ====================================================
+
 
 test(
     'TC_CN_031 - Verify Reply displays 255 character warning',
@@ -1744,11 +1721,11 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_032
 // Reply - More Than 255 Characters
 // NEGATIVE
-// ====================================================
+
 
 test(
     'TC_CN_032 - Verify Reply does not accept more than 255 characters',
@@ -1801,11 +1778,11 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_033
 // Forward - Recipient Required
 // NEGATIVE
-// ====================================================
+
 
 test(
     'TC_CN_033 - Verify Forward requires Recipient',
@@ -1867,10 +1844,10 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_034
 // Forward Recipient Dropdown
-// ====================================================
+
 
 test(
     'TC_CN_034 - Verify Forward Recipient dropdown',
@@ -1931,26 +1908,26 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_035
 // Add Note - Message Required
 // NEGATIVE TEST
-// ====================================================
+
 
 test(
     'TC_CN_035 - Verify Message is mandatory in Add Note',
     async ({ page }) => {
 
-        // ====================================================
+        
         // STEP 1: Open Add Note modal
-        // ====================================================
+        
 
         await openAddNoteModal(page);
 
 
-        // ====================================================
+        
         // STEP 2: Locate visible Add Note modal
-        // ====================================================
+        
 
         const modal = page.locator(
             '.modal.show'
@@ -1971,9 +1948,9 @@ test(
         ).toBeVisible();
 
 
-        // ====================================================
+        
         // STEP 3: Open Recipient dropdown
-        // ====================================================
+        
 
         const recipientButton =
             modal.locator(
@@ -1988,9 +1965,9 @@ test(
         await recipientButton.click();
 
 
-        // ====================================================
+        
         // STEP 4: Verify dropdown opened
-        // ====================================================
+        
 
         await expect(
             recipientButton
@@ -2016,12 +1993,12 @@ test(
         });
 
 
-        // ====================================================
+        
         // STEP 5: Select Julian Recipient
         //
         // FIX:
         // Locate visible Julian label instead of getByRole()
-        // ====================================================
+        
 
         const julianRecipient =
             recipientDropdown
@@ -2044,9 +2021,9 @@ test(
         await julianRecipient.click();
 
 
-        // ====================================================
+        
         // STEP 6: Verify Julian checkbox is selected
-        // ====================================================
+        
 
         const julianCheckbox =
             julianRecipient.locator(
@@ -2061,9 +2038,9 @@ test(
         });
 
 
-        // ====================================================
+        
         // STEP 7: Keep Message blank intentionally
-        // ====================================================
+        
 
         const messageField =
             modal.getByPlaceholder(
@@ -2081,9 +2058,9 @@ test(
         ).toHaveValue('');
 
 
-        // ====================================================
+        
         // STEP 8: Click Send
-        // ====================================================
+        
 
         await modal.getByRole(
             'button',
@@ -2093,9 +2070,9 @@ test(
         ).click();
 
 
-        // ====================================================
+        
         // STEP 9: Verify Message mandatory validation
-        // ====================================================
+        
 
         const validationError =
             modal.getByText(
@@ -2113,9 +2090,9 @@ test(
         });
 
 
-        // ====================================================
+        
         // STEP 10: Modal should remain open
-        // ====================================================
+        
 
         await expect(
             modal
@@ -2129,11 +2106,11 @@ test(
     }
 );
 
-// ====================================================
+
 // TC_CN_036
 // Add Note - Recipient Required
 // NEGATIVE
-// ====================================================
+
 
 test(
     'TC_CN_036 - Verify Recipient is mandatory in Add Note',
@@ -2172,10 +2149,10 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_037
 // Select All Recipients
-// ====================================================
+
 
 test(
     'TC_CN_037 - Verify Select All recipients option',
@@ -2193,9 +2170,9 @@ test(
         ).toBeVisible();
 
 
-        // ====================================================
+        
         // Open Recipient dropdown
-        // ====================================================
+        
 
         const recipientDropdownButton =
             modal.locator(
@@ -2231,9 +2208,9 @@ test(
         ).toBeVisible();
 
 
-        // ====================================================
+        
         // Click Select All
-        // ====================================================
+        
 
         const selectAllMenuItem =
             recipientDropdown
@@ -2249,9 +2226,9 @@ test(
         await selectAllMenuItem.click();
 
 
-        // ====================================================
+        
         // Verify Select All checkbox
-        // ====================================================
+        
 
         const selectAllCheckbox =
             recipientDropdown.locator(
@@ -2265,9 +2242,9 @@ test(
         });
 
 
-        // ====================================================
+        
         // Verify individual recipient checkboxes are selected
-        // ====================================================
+        
 
         const recipientCheckboxes =
             recipientDropdown.locator(
@@ -2309,10 +2286,10 @@ test(
     }
 );
 
-// ====================================================
+
 // TC_CN_038
 // Pagination UI
-// ====================================================
+
 
 test(
     'TC_CN_038 - Verify Pagination controls',
@@ -2358,10 +2335,10 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_039
 // Verify Pagination Limit Options
-// ====================================================
+
 
 test(
     'TC_CN_039 - Verify pagination page-size options',
@@ -2408,10 +2385,10 @@ test(
 );
 
 
-// ====================================================
+
 // TC_CN_040
 // Verify Regular Retail / Counter Notes active state
-// ====================================================
+
 
 test(
     'TC_CN_040 - Verify Counter Notes menu is active',
